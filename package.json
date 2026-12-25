@@ -1,0 +1,25 @@
+{
+  "name": "knowapex-models",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "model:car": "node models/build-car.mjs",
+    "model:all": "node models/build-arsenal.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "0.544.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.180.0",
+    "sharp": "0.35.6",
+    "typescript": "5.9.3"
+  }
+}

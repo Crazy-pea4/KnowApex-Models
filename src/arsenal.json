@@ -1,0 +1,118 @@
+[
+  {
+    "id": "car",
+    "name": "C.A.R."
+  },
+  {
+    "id": "r-99",
+    "name": "R-99"
+  },
+  {
+    "id": "volt",
+    "name": "VOLT"
+  },
+  {
+    "id": "alternator",
+    "name": "ALTERNATOR"
+  },
+  {
+    "id": "prowler",
+    "name": "PROWLER"
+  },
+  {
+    "id": "r-301",
+    "name": "R-301"
+  },
+  {
+    "id": "flatline",
+    "name": "FLATLINE"
+  },
+  {
+    "id": "hemlok",
+    "name": "HEMLOK"
+  },
+  {
+    "id": "havoc",
+    "name": "HAVOC"
+  },
+  {
+    "id": "nemesis",
+    "name": "NEMESIS"
+  },
+  {
+    "id": "spitfire",
+    "name": "SPITFIRE"
+  },
+  {
+    "id": "l-star",
+    "name": "L-STAR"
+  },
+  {
+    "id": "devotion",
+    "name": "DEVOTION"
+  },
+  {
+    "id": "rampage",
+    "name": "RAMPAGE"
+  },
+  {
+    "id": "g7-scout",
+    "name": "G7 SCOUT"
+  },
+  {
+    "id": "30-30-repeater",
+    "name": "30-30"
+  },
+  {
+    "id": "triple-take",
+    "name": "TRIPLE TAKE"
+  },
+  {
+    "id": "bocek-max",
+    "name": "BOCEK"
+  },
+  {
+    "id": "kraber",
+    "name": "KRABER"
+  },
+  {
+    "id": "sentinel",
+    "name": "SENTINEL"
+  },
+  {
+    "id": "longbow-dmr",
+    "name": "LONGBOW"
+  },
+  {
+    "id": "charge-rifle",
+    "name": "CHARGE"
+  },
+  {
+    "id": "peacekeeper",
+    "name": "PEACEKEEPER"
+  },
+  {
+    "id": "mastiff",
+    "name": "MASTIFF"
+  },
+  {
+    "id": "eva-8",
+    "name": "EVA-8"
+  },
+  {
+    "id": "mozambique-akimbo",
+    "name": "MOZAMBIQUE"
+  },
+  {
+    "id": "wingman",
+    "name": "WINGMAN"
+  },
+  {
+    "id": "re-45-burst",
+    "name": "RE-45"
+  },
+  {
+    "id": "p2020",
+    "name": "P2020"
+  }
+]
